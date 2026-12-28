@@ -3,6 +3,12 @@
 Release notes for every version are published with its
 [GitHub Release](https://github.com/LFDT-Iguazu/iguazu-engine/releases).
 
+## Unreleased
+
+### Removed
+
+- The unused `VerifiersKeystore` (`validator/storage`). The execution layer manages verifier keys itself.
+
 ## v0.2.0
 
 ### Changed
